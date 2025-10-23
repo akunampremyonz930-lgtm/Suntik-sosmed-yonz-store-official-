@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Harga Layanan Sosmed</title>
+    <style>
+        /* CSS untuk styling */
+        body {
+            /* Warna latar belakang merah tua */
+            background-color: #8B0000; 
+            /* Warna teks default menjadi putih */
+            color: white; 
+            /* Font dasar */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .halaman-daftar-harga {
+            max-width: 600px;
+            margin: 0 auto; /* Memusatkan kontainer utama */
+        }
+
+        /* Styling untuk Judul Utama (Yonz Store Official) */
+        .judul-utama {
+            margin-top: 20px; 
+            margin-bottom: 40px; 
+            font-size: 1.5em; 
+            font-weight: bold; 
+        }
+        
+        /* Styling untuk teks bergerak (marquee) */
+        marquee {
+            color: white; 
+            padding: 5px 0;
+            border-bottom: 2px solid #FFD700; 
+        }
+
+        .kategori-harga {
+            margin-bottom: 20px; 
+            border-bottom: 1px solid #A9A9A9; 
+            padding-bottom: 15px;
+        }
+
+        .kategori-harga h3 {
+            font-size: 1.2em;
+            text-decoration: underline;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        .kategori-harga p {
+            margin: 5px 0;
+            display: flex; 
+            justify-content: space-between;
+        }
+
+        .kategori-harga small {
+            display: block;
+            margin-top: 10px;
+            font-style: italic;
+            font-size: 0.8em;
+            color: #FFD700; 
+        }
+        
+        /* CSS untuk Tombol */
+        .tombol-container {
+            padding: 20px 0;
+            text-align: center; /* Untuk memastikan tombol ada di tengah jika ada ruang */
+        }
+
+        .tombol {
+            display: block; /* Membuat tombol mengambil lebar penuh container */
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            text-align: center;
+            text-decoration: none; /* Hapus garis bawah pada link */
+            font-weight: bold;
+            border: none;
+            border-radius: 8px; /* Sudut tombol melengkung */
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Efek bayangan */
+            transition: background-color 0.3s;
+            font-size: 1em;
+        }
+
+        .tombol-merah {
+            background-color: #C00000; /* Warna merah gelap untuk tombol */
+            color: white;
+            border: 2px solid #FFD700; /* Garis tepi kuning-emas */
+        }
+        
+        .tombol-merah:hover {
+            background-color: #FF0000; /* Warna lebih terang saat di-hover */
+        }
+    </style>
+</head>
+<body>
+
+<div class="halaman-daftar-harga">
+    
+    <div class="judul-utama">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            Yonz Store Official
+        </marquee>
+    </div>
+    
+    <div class="kategori-harga">
+        <h3>Suntik Views Instant</h3>
+        <p><span>1k Views</span><span>Rp 500</span></p>
+        <p><span>4k Views</span><span>Rp 1.000</span></p>
+        <p><span>8k Views</span><span>Rp 1.500</span></p>
+        <p><span>10k Views</span><span>Rp 2.000</span></p>
+        <p><span>25k Views</span><span>Rp 4.000</span></p>
+        <p><span>50k Views</span><span>Rp 6.000</span></p>
+        <p><span>100k Views</span><span>Rp 10.000</span></p>
+        <p><span>1Jt Views</span><span>Rp 99.000</span></p>
+    </div>
+
+    <div class="kategori-harga">
+        <h3>Suntik Views Indonesia 🇮🇩</h3>
+        <p><span>1k Views</span><span>Rp 2.500</span></p>
+        <p><span>2k Views</span><span>Rp 4.000</span></p>
+        <p><span>5k Views</span><span>Rp 7.000</span></p>
+        <p><span>10k Views</span><span>Rp 15.000</span></p>
+        <p><span>25k Views</span><span>Rp 25.000</span></p>
+        <p><span>50k Views</span><span>Rp 65.000</span></p>
+        <small>> Tidak ada garansi apapun jika terjadi drop baik itu refund maupun isi ulang. Pesan dengan risiko Anda sendiri.</small>
+    </div>
+    
+    <div class="kategori-harga">
+        <h3>Suntik Like Drop</h3>
+        <p><span>100 Like</span><span>Rp 1.000</span></p>
+        <p><span>500 Like</span><span>Rp 2.500</span></p>
+        <p><span>1k Like</span><span>Rp 4.000</span></p>
+        <p><span>5k Like</span><span>Rp 13.000</span></p>
+        <p><span>10k Like</span><span>Rp 26.000</span></p>
+        <p><span>100k Like</span><span>Rp 240.000</span></p>
+        <p><span>1Jt Like</span><span>Rp 2.400.000</span></p>
+    </div>
+
+    <div class="kategori-harga">
+        <h3>Suntik Like Non Drop</h3>
+        <p><span>100 Like</span><span>Rp 2.000</span></p>
+        <p><span>500 Like</span><span>Rp 5.000</span></p>
+        <p><span>1k Like</span><span>Rp 8.000</span></p>
+        <p><span>2k Like</span><span>Rp 12.000</span></p>
+        <p><span>5k Like</span><span>Rp 30.000</span></p>
+        <p><span>10k Like</span><span>Rp 55.000</span></p>
+        <p><span>100k Like</span><span>Rp 499.000</span></p>
+        <p><span>1Jt Like</span><span>Rp 5.000.000</span></p>
+    </div>
+    
+    <div class="tombol-container">
+        <a href="#" class="tombol tombol-merah">PAYMENT</a>
+        
+        <a href="#" class="tombol tombol-merah">SOSMED LAIN? HUBUNGI & CLICK BUTTON</a>
+        
+        <div style="font-size: 0.9em; margin-top: 20px; text-align: center;">
+            <p style="color: yellow;">Catatan:</p>
+            <p>Jika Nomor Tidak Aktif Bisa Saja Terkena Kenon,</p>
+            <p>Diharapkan untuk Chat Nomor Kedua Atau Nomor Ketiga</p>
+            <p>pada button di link awal. Terimakasih!!!</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
